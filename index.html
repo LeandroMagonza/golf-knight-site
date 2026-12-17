@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://golf-knight.com/">
   <meta property="og:title" content="Golf Knight">
   <meta property="og:description" content="An isekai golf roguelite: summoned to a fantasy world with only your golf clubs, stop the horde with perfect swings.">
-  <meta property="og:image" content="https://golf-knight.com/img/compartir.jpg">
+  <meta property="og:image" content="https://golf-knight.com/img/compartir.jpg?v=1612">
   <meta name="twitter:card" content="summary_large_image">
   <!--
     La página del juego en golf-knight.com (20/10, Leandro: «una landing mucho más linda, con videos y las
@@ -57,6 +57,10 @@
     .brand img { width: 32px; height: 32px; }
     .bar nav { display: flex; gap: 18px; margin-left: auto; }
     .bar nav a { color: var(--text); text-decoration: none; font-size: 15px; opacity: 0.85; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6); }
+    .testers { color: var(--gold-light); font: 600 15px var(--sans); text-decoration: none; text-shadow: 0 1px 4px #0b1626; padding: 10px 0; }
+    .testers:hover, .testers:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+    #amigos { scroll-margin-top: 80px; }
+    #amigos:target, #amigos:focus-within { border-color: var(--gold); }
     .bar nav a:hover { opacity: 1; color: var(--gold); }
     /* el menú de idioma (idioma.js): el globo con el de ahora, y la lista abajo */
     .lang { position: relative; }
@@ -186,10 +190,12 @@
     }
     @media (max-width: 560px) {
       section { padding: 64px 0; }
-      .hero picture img { object-position: 8% 60%; }
+      .hero picture img { object-position: 50% 60%; }
       .hero .content { padding-top: 84px; }
       .btn { font-size: 21px; padding: 14px 30px; }
       .bar .btn { display: none; }
+      .bar .wrap { gap: 10px; }
+      .brand { font-size: 16px; gap: 6px; }
       .story .pics .shot:nth-child(2) { margin-left: 0; }
       .clubs { grid-template-columns: 1fr 1fr; gap: 10px; }
       .facts { grid-template-columns: 1fr; }
@@ -206,6 +212,7 @@
         <a href="#partidas" data-es="Videos" data-en="Videos">Videos</a>
       </nav>
       <div class="lang"></div>
+      <a class="testers" href="#amigos">Testers</a>
       <a class="btn" data-play href="itch/" data-es="Jugar" data-en="Play">Jugar</a>
     </div>
   </header>
@@ -213,9 +220,9 @@
   <main id="top">
     <header class="hero">
       <picture>
-        <source media="(max-aspect-ratio: 4/5)" srcset="img/portada-alta.webp">
-        <source media="(max-width: 1300px)" srcset="img/portada-1280.webp">
-        <img src="img/portada-1920.webp" alt="" fetchpriority="high">
+        <source media="(max-aspect-ratio: 4/5)" srcset="img/portada-alta.webp?v=1612">
+        <source media="(max-width: 1300px)" srcset="img/portada-1280.webp?v=1612">
+        <img src="img/portada-1920.webp?v=1612" alt="" fetchpriority="high">
       </picture>
       <div class="content">
         <h1 class="title">GOLF KNIGHT</h1>
@@ -238,8 +245,8 @@
           <p class="punch" data-es="Le tocaron los palos de golf." data-en="He got the golf clubs.">Le tocaron los palos de golf.</p>
         </div>
         <div class="pics reveal">
-          <button type="button" class="shot" data-zoom><img data-img="cine-feria" src="img/es/cine-feria.webp" alt="La feria medieval: el caballero disfrazado entre los puestos" data-es-alt="La feria medieval: el caballero disfrazado entre los puestos" data-en-alt="The medieval fair: the knight in costume among the stalls" loading="lazy"></button>
-          <button type="button" class="shot" data-zoom><img data-img="cine-mago" src="img/es/cine-mago.webp" alt="El círculo de invocación: el mago y el caballero recién llegado" data-es-alt="El círculo de invocación: el mago y el caballero recién llegado" data-en-alt="The summoning circle: the wizard and the newly arrived knight" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="cine-feria" src="img/es/cine-feria.webp?v=1612" alt="La feria medieval: el caballero disfrazado entre los puestos" data-es-alt="La feria medieval: el caballero disfrazado entre los puestos" data-en-alt="The medieval fair: the knight in costume among the stalls" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="cine-mago" src="img/es/cine-mago.webp?v=1612" alt="El círculo de invocación: el mago y el caballero recién llegado" data-es-alt="El círculo de invocación: el mago y el caballero recién llegado" data-en-alt="The summoning circle: the wizard and the newly arrived knight" loading="lazy"></button>
         </div>
       </div>
     </section>
@@ -253,7 +260,7 @@
              data-en="Hordes march at you from the end of the course. Pick the club, aim, charge the swing and nail the timing.">Las hordas vienen desde el fondo de la cancha. Elegí el palo, apuntá, cargá el golpe y clavá el momento justo.</p>
         </div>
         <div class="shot loop reveal">
-          <video src="media/hidra.webm" poster="media/hidra.webp" autoplay muted loop playsinline preload="metadata" aria-label="La pelea con la hidra" data-es-label="La pelea con la hidra" data-en-label="The fight with the hydra"></video>
+          <video src="media/hidra.webm" poster="media/hidra.webp?v=1612" autoplay muted loop playsinline preload="metadata" aria-label="La pelea con la hidra" data-es-label="La pelea con la hidra" data-en-label="The fight with the hydra"></video>
           <span class="badge" data-es="Jefe: la hidra" data-en="Boss: the hydra">Jefe: la hidra</span>
         </div>
         <div class="clubs reveal">
@@ -268,7 +275,7 @@
     <section class="features">
       <div class="wrap">
         <div class="row reveal">
-          <button type="button" class="shot" data-zoom><img data-img="1-oleada" src="img/es/1-oleada.webp" alt="Una oleada llegando, con los poderes arriba de cada enemigo" data-es-alt="Una oleada llegando, con los poderes arriba de cada enemigo" data-en-alt="A wave coming in, with each enemy's power above its head" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="1-oleada" src="img/es/1-oleada.webp?v=1612" alt="Una oleada llegando, con los poderes arriba de cada enemigo" data-es-alt="Una oleada llegando, con los poderes arriba de cada enemigo" data-en-alt="A wave coming in, with each enemy's power above its head" loading="lazy"></button>
           <div>
             <h3 data-es="Cada enemigo trae un poder" data-en="Every enemy brings a power">Cada enemigo trae un poder</h3>
             <p data-es="Y cada poder pide otra respuesta:" data-en="And every power asks for a different answer:">Y cada poder pide otra respuesta:</p>
@@ -280,7 +287,7 @@
           </div>
         </div>
         <div class="row reveal">
-          <button type="button" class="shot" data-zoom><img data-img="2-rayo-y-fuego" src="img/es/2-rayo-y-fuego.webp" alt="El rayo saltando entre un grupo prendido fuego" data-es-alt="El rayo saltando entre un grupo prendido fuego" data-en-alt="Lightning jumping through a group on fire" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="2-rayo-y-fuego" src="img/es/2-rayo-y-fuego.webp?v=1612" alt="El rayo saltando entre un grupo prendido fuego" data-es-alt="El rayo saltando entre un grupo prendido fuego" data-en-alt="Lightning jumping through a group on fire" loading="lazy"></button>
           <div>
             <h3 data-es="Armá tu caballero entre oleadas" data-en="Build your knight between waves">Armá tu caballero entre oleadas</h3>
             <p data-es="Tiros de fuego, hielo, rayo y viento, guantes y maestrías que mezclan elementos. El fuego explota, el viento los junta, el rayo salta."
@@ -288,7 +295,7 @@
           </div>
         </div>
         <div class="row reveal">
-          <button type="button" class="shot" data-zoom><img data-img="4-cartas" src="img/es/4-cartas.webp" alt="Elegir una carta entre oleadas" data-es-alt="Elegir una carta entre oleadas" data-en-alt="Picking a card between waves" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="4-cartas" src="img/es/4-cartas.webp?v=1612" alt="Elegir una carta entre oleadas" data-es-alt="Elegir una carta entre oleadas" data-en-alt="Picking a card between waves" loading="lazy"></button>
           <div>
             <h3 data-es="Una carta después de cada oleada" data-en="A card after every wave">Una carta después de cada oleada</h3>
             <p data-es="Habilidades que se tiran con Q, W, E y R, mejoras que funcionan solas, y maestrías para el que ya domina un elemento. Cada partida, otro caballero."
@@ -296,7 +303,7 @@
           </div>
         </div>
         <div class="row reveal">
-          <button type="button" class="shot" data-zoom><img data-img="3-jefe" src="img/es/3-jefe.webp" alt="La última oleada, con el jefe y su escolta" data-es-alt="La última oleada, con el jefe y su escolta" data-en-alt="The last wave, with the boss and its escort" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="3-jefe" src="img/es/3-jefe.webp?v=1612" alt="La última oleada, con el jefe y su escolta" data-es-alt="La última oleada, con el jefe y su escolta" data-en-alt="The last wave, with the boss and its escort" loading="lazy"></button>
           <div>
             <h3 data-es="Tres escenarios y un jefe" data-en="Three scenarios and a boss">Tres escenarios y un jefe</h3>
             <p data-es="Con otros poderes de enemigos en cada partida. Al final te espera un jefe, y cada jefe se pelea distinto."
@@ -304,7 +311,7 @@
           </div>
         </div>
         <div class="row reveal">
-          <button type="button" class="shot" data-zoom><img data-img="5-de-a-dos" src="img/es/5-de-a-dos.webp" alt="El caballero y Abe en el mismo momento, cada uno en su pantalla" data-es-alt="El caballero y Abe en el mismo momento, cada uno en su pantalla" data-en-alt="The knight and Abe at the same moment, each on their own screen" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="5-de-a-dos" src="img/es/5-de-a-dos.webp?v=1612" alt="El caballero y Abe en el mismo momento, cada uno en su pantalla" data-es-alt="El caballero y Abe en el mismo momento, cada uno en su pantalla" data-en-alt="The knight and Abe at the same moment, each on their own screen" loading="lazy"></button>
           <div>
             <h3 data-es="De a dos, con un enlace" data-en="Play with a friend, from a link">De a dos, con un enlace</h3>
             <p data-es="Pasale un enlace a un amigo y entra como Abe, el mago, desde el navegador, sin instalar nada. Abe marca enemigos para tu próximo golpe, los junta con remolinos, los silencia y pone trampas."
@@ -347,7 +354,7 @@
         <p class="lead" data-es="Probá la demo gratis en el navegador. Si te gusta, el juego completo es para Windows." data-en="Try the free demo in your browser. If you like it, the full game is for Windows.">Probá la demo gratis en el navegador. Si te gusta, el juego completo es para Windows.</p>
         <a class="btn" data-play href="itch/"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg><span data-es="Jugar" data-en="Play">Jugar</span></a>
         <p class="abe" data-es="¿Te invitaron a ser Abe, el mago? Abrí el enlace que te pasaron: te trae directo a la partida." data-en="Invited to play as Abe, the wizard? Open the link you got: it takes you straight into the game.">¿Te invitaron a ser Abe, el mago? Abrí el enlace que te pasaron: te trae directo a la partida.</p>
-        <details>
+        <details id="amigos">
           <summary data-es="¿Ayudás a probarlo? Entrá con la contraseña" data-en="Helping test it? Enter with the password">¿Ayudás a probarlo? Entrá con la contraseña</summary>
           <form id="friends">
             <input id="password" type="password" autocomplete="current-password" aria-label="Contraseña" data-es-label="Contraseña" data-en-label="Password">
@@ -385,7 +392,7 @@
     const TEXTS = { wrong: ['Esa no es la contraseña.', "That's not the password."], offline: ['No se pudo comprobar: probá de nuevo.', "Couldn't check it: try again."] };
     function onLang(lang) {
       // las capturas tienen el juego en español o en inglés (los otros idiomas, por ahora, las inglesas)
-      for (const img of document.querySelectorAll('img[data-img]')) img.src = `img/${lang === 'es' ? 'es' : 'en'}/${img.dataset.img}.webp`;
+      for (const img of document.querySelectorAll('img[data-img]')) img.src = `img/${lang === 'es' ? 'es' : 'en'}/${img.dataset.img}.webp?v=1612`;
       document.getElementById('error').textContent = '';
     }
     gkLang.onChange(onLang);
@@ -426,6 +433,20 @@
       });
     }
 
+    // El enlace se puede compartir sin conocer la dirección de la completa.
+    function openTesters() {
+      if (location.hash !== '#amigos') return;
+      const panel = document.getElementById('amigos');
+      panel.open = true;
+      panel.scrollIntoView({ block: 'center', behavior: 'instant' });
+      document.getElementById('password').focus({ preventScroll: true });
+    }
+    addEventListener('hashchange', openTesters);
+    document.querySelector('.testers').addEventListener('click', () => {
+      if (location.hash === '#amigos') openTesters();
+    });
+    openTesters();
+
     // La completa, para los que ayudan a probar: vive en una carpeta que sale de la contraseña (la misma
     // cuenta que hace tools/deploy.mjs). La contraseña no está en ningún lado de la página.
     async function folderFor(password) {
@@ -435,7 +456,9 @@
     }
     async function exists(folder) {
       const res = await fetch(`${folder}/index.html`, { method: 'HEAD', cache: 'no-store' });
-      return res.ok;
+      if (res.status === 404) return false;
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return true;
     }
     const KEY = 'gk.amigos';
     // el que ya entró una vez va directo. Lo que venga en el enlace (?click=uno) pasa a la completa
