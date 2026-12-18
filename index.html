@@ -245,8 +245,8 @@
           <p class="punch" data-es="Le tocaron los palos de golf." data-en="He got the golf clubs.">Le tocaron los palos de golf.</p>
         </div>
         <div class="pics reveal">
-          <button type="button" class="shot" data-zoom><img data-img="cine-feria" src="img/es/cine-feria.webp?v=1612" alt="La feria medieval: el caballero disfrazado entre los puestos" data-es-alt="La feria medieval: el caballero disfrazado entre los puestos" data-en-alt="The medieval fair: the knight in costume among the stalls" loading="lazy"></button>
-          <button type="button" class="shot" data-zoom><img data-img="cine-mago" src="img/es/cine-mago.webp?v=1612" alt="El círculo de invocación: el mago y el caballero recién llegado" data-es-alt="El círculo de invocación: el mago y el caballero recién llegado" data-en-alt="The summoning circle: the wizard and the newly arrived knight" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="cine-feria" src="img/es/cine-feria.webp?v=1812" alt="La feria medieval: el caballero disfrazado entre los puestos" data-es-alt="La feria medieval: el caballero disfrazado entre los puestos" data-en-alt="The medieval fair: the knight in costume among the stalls" loading="lazy"></button>
+          <button type="button" class="shot" data-zoom><img data-img="cine-mago" src="img/es/cine-mago.webp?v=1812" alt="El círculo de invocación: el mago y el caballero recién llegado" data-es-alt="El círculo de invocación: el mago y el caballero recién llegado" data-en-alt="The summoning circle: the wizard and the newly arrived knight" loading="lazy"></button>
         </div>
       </div>
     </section>
@@ -255,12 +255,12 @@
       <div class="wrap">
         <div class="head reveal">
           <span class="eyebrow" data-es="Cómo se juega" data-en="How it plays">Cómo se juega</span>
-          <h2 data-es="Defendé la puerta de Valdehoyo con tu swing" data-en="Defend the gate of Valdehoyo with your swing">Defendé la puerta de Valdehoyo con tu swing</h2>
+          <h2 data-es="Defendé la puerta de Brumalta con tu swing" data-en="Defend the gate of Brumalta with your swing">Defendé la puerta de Brumalta con tu swing</h2>
           <p class="lead" data-es="Las hordas vienen desde el fondo de la cancha. Elegí el palo, apuntá, cargá el golpe y clavá el momento justo."
              data-en="Hordes march at you from the end of the course. Pick the club, aim, charge the swing and nail the timing.">Las hordas vienen desde el fondo de la cancha. Elegí el palo, apuntá, cargá el golpe y clavá el momento justo.</p>
         </div>
         <div class="shot loop reveal">
-          <video src="media/hidra.webm" poster="media/hidra.webp?v=1612" autoplay muted loop playsinline preload="metadata" aria-label="La pelea con la hidra" data-es-label="La pelea con la hidra" data-en-label="The fight with the hydra"></video>
+          <video src="media/hidra.webm?v=1812" poster="media/hidra.webp?v=1812" autoplay muted loop playsinline preload="metadata" aria-label="La pelea con la hidra" data-es-label="La pelea con la hidra" data-en-label="The fight with the hydra"></video>
           <span class="badge" data-es="Jefe: la hidra" data-en="Boss: the hydra">Jefe: la hidra</span>
         </div>
         <div class="clubs reveal">
@@ -335,9 +335,10 @@
           <h2 data-es="Partidas enteras, sin cortes" data-en="Full runs, uncut">Partidas enteras, sin cortes</h2>
         </div>
         <div class="player reveal">
-          <div class="shot"><video id="run" controls preload="none" playsinline poster="videos/partida.jpg" src="videos/partida.webm"></video></div>
+          <div class="shot"><video id="run" controls preload="none" playsinline poster="videos/partida.jpg?v=1812" src="videos/partida.webm?v=1812"></video></div>
           <div class="tabs" id="tabs">
-            <button type="button" data-run="partida" aria-pressed="true" data-es="Desde el principio" data-en="From the start">Desde el principio</button>
+            <button type="button" data-run="partida" aria-pressed="true" data-es="Partida completa" data-en="Full run">Partida completa</button>
+            <button type="button" data-run="oleada-6" aria-pressed="false" data-es="Oleada 6" data-en="Wave 6">Oleada 6</button>
             <button type="button" data-run="oleada-9" aria-pressed="false" data-es="Oleada 9" data-en="Wave 9">Oleada 9</button>
             <button type="button" data-run="jefe-minotauro" aria-pressed="false" data-es="Jefe: el minotauro" data-en="Boss: the minotaur">Jefe: el minotauro</button>
             <button type="button" data-run="jefe-hidra" aria-pressed="false" data-es="Jefe: la hidra" data-en="Boss: the hydra">Jefe: la hidra</button>
@@ -392,7 +393,7 @@
     const TEXTS = { wrong: ['Esa no es la contraseña.', "That's not the password."], offline: ['No se pudo comprobar: probá de nuevo.', "Couldn't check it: try again."] };
     function onLang(lang) {
       // las capturas tienen el juego en español o en inglés (los otros idiomas, por ahora, las inglesas)
-      for (const img of document.querySelectorAll('img[data-img]')) img.src = `img/${lang === 'es' ? 'es' : 'en'}/${img.dataset.img}.webp?v=1612`;
+      for (const img of document.querySelectorAll('img[data-img]')) img.src = `img/${lang === 'es' ? 'es' : 'en'}/${img.dataset.img}.webp?v=1812`;
       document.getElementById('error').textContent = '';
     }
     gkLang.onChange(onLang);
@@ -427,8 +428,8 @@
     for (const b of document.querySelectorAll('[data-run]')) {
       b.addEventListener('click', () => {
         for (const o of document.querySelectorAll('[data-run]')) o.setAttribute('aria-pressed', String(o === b));
-        run.poster = `videos/${b.dataset.run}.jpg`;
-        run.src = `videos/${b.dataset.run}.webm`;
+        run.poster = `videos/${b.dataset.run}.jpg?v=1812`;
+        run.src = `videos/${b.dataset.run}.webm?v=1812`;
         run.play().catch(() => { /* sin permiso para arrancar solo: queda el botón */ });
       });
     }

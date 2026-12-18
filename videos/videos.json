@@ -3,10 +3,10 @@
     "name": "partida",
     "file": "partida.webm",
     "poster": "partida.jpg",
-    "title": "Una partida desde el principio",
-    "en": "A run from the start",
-    "seconds": 150,
-    "date": "2026-10-19"
+    "title": "Partida completa",
+    "en": "Full run",
+    "seconds": 551,
+    "date": "2026-12-18"
   },
   {
     "name": "oleada-6",
@@ -14,8 +14,8 @@
     "poster": "oleada-6.jpg",
     "title": "Oleada 6",
     "en": "Wave 6",
-    "seconds": 120,
-    "date": "2026-10-19"
+    "seconds": 54,
+    "date": "2026-12-18"
   },
   {
     "name": "oleada-9",
@@ -23,8 +23,8 @@
     "poster": "oleada-9.jpg",
     "title": "Oleada 9",
     "en": "Wave 9",
-    "seconds": 120,
-    "date": "2026-10-19"
+    "seconds": 55,
+    "date": "2026-12-18"
   },
   {
     "name": "jefe-minotauro",
@@ -32,8 +32,8 @@
     "poster": "jefe-minotauro.jpg",
     "title": "Jefe: el minotauro",
     "en": "Boss: the minotaur",
-    "seconds": 92,
-    "date": "2026-10-19"
+    "seconds": 120,
+    "date": "2026-12-18"
   },
   {
     "name": "jefe-hidra",
@@ -41,7 +41,7 @@
     "poster": "jefe-hidra.jpg",
     "title": "Jefe: la hidra",
     "en": "Boss: the hydra",
-    "seconds": 120,
-    "date": "2026-10-19"
+    "seconds": 109,
+    "date": "2026-12-18"
   }
 ]

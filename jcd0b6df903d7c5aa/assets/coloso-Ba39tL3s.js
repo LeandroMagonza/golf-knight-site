@@ -1,0 +1,1 @@
+import{t as e}from"./coloso-DclomnbF.js";export{e as Coloso};
